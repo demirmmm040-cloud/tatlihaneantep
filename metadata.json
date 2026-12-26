@@ -1,0 +1,6 @@
+{
+  "name": "Tatlıhane — Gaziantep",
+  "description": "Gaziantep Şehitkamil'de imza lezzeti Pakize, Dubai Cup, Fıstıklı San Sebastian ve özgün tatlılarıyla premium butik tatlı deneyimi sunan Tatlıhane.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

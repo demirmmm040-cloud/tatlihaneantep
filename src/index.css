@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #063B20;
+  --color-forest-deep: #042916;
+  --color-forest-soft: #0C502D;
+  --color-cream: #F6F0E5;
+  --color-cream-warm: #EFE6D6;
+  --color-cream-light: #FBF8F2;
+  --color-chocolate: #38251D;
+  --color-chocolate-dark: #231610;
+  --color-gold: #C7A56B;
+  --color-gold-light: #D9BD8B;
+  --color-gold-dark: #9B7B45;
+
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-chocolate-dark);
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+/* Smooth reveal animations using compositor-only properties */
+.reveal-base {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 700ms cubic-bezier(0.16, 1, 0.3, 1),
+              transform 700ms cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Subtle hero entry animations */
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-enter {
+  animation: heroFadeUp 850ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.hero-enter-delay-1 {
+  opacity: 0;
+  animation: heroFadeUp 850ms cubic-bezier(0.16, 1, 0.3, 1) 120ms forwards;
+}
+
+.hero-enter-delay-2 {
+  opacity: 0;
+  animation: heroFadeUp 850ms cubic-bezier(0.16, 1, 0.3, 1) 240ms forwards;
+}
+
+.hero-enter-delay-3 {
+  opacity: 0;
+  animation: heroFadeUp 850ms cubic-bezier(0.16, 1, 0.3, 1) 360ms forwards;
+}
+
+/* Hide scrollbars cleanly for horizontal mobile sliders */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal-base,
+  .hero-enter,
+  .hero-enter-delay-1,
+  .hero-enter-delay-2,
+  .hero-enter-delay-3 {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
