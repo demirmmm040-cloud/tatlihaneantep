@@ -10,6 +10,12 @@ export const BRAND_IMAGES = {
   coffeeExtraction: '/src/assets/images/coffee_step_extraction_v2.jpg',
   coffeeMilk: '/src/assets/images/coffee_step_milk_1798453054834.jpg',
   coffeeLatteArt: '/src/assets/images/coffee_step_latte_art_1798453054716.jpg',
+  eventBirthday: '/src/assets/images/event_birthday_1798453608375.jpg',
+  eventFriends: '/src/assets/images/event_friends_1798453608225.jpg',
+  eventFamily: '/src/assets/images/event_family_1798453608833.jpg',
+  eventGroup: '/src/assets/images/event_group_table_1798453609327.jpg',
+  eventBusiness: '/src/assets/images/event_business_meeting_1798453610094.jpg',
+  eventSpecial: '/src/assets/images/event_special_occasion_1798453609671.jpg',
 } as const;
 
 export const BRAND_CONTACT = {
@@ -18,6 +24,8 @@ export const BRAND_CONTACT = {
   address: 'Değirmiçem, Mehmet Emin Kılıçkale Cd., 27090 Şehitkamil/Gaziantep',
   phoneDisplay: '0342 909 55 17',
   phoneHref: 'tel:+903429095517',
+  // WhatsApp Business numarasını ülke kodu ile, boşluk ve "+" olmadan güncelleyebilirsiniz (ör. '905XXXXXXXXX').
+  whatsappNumber: '903429095517',
   instagramHandle: '@gaziantep_tatlihane',
   instagramUrl: 'https://www.instagram.com/gaziantep_tatlihane/',
   onlineMenuUrl: 'https://qrmenuapp.akinsoft.com.tr/N7VBHF/merkez/menu',
@@ -375,5 +383,64 @@ export const COFFEE_JOURNEY_STEPS: CoffeeJourneyStep[] = [
     detailNote: 'Zarif latte art · Özenli servis · Sıcak fincan',
     image: BRAND_IMAGES.coffeeLatteArt,
     imageAlt: 'Koyu yeşil mermer üzerinde fincana latte art dökülüşü için temsili yakın plan fotoğraf',
+  },
+];
+
+export interface OrganizationType {
+  id: string;
+  title: string;
+  description: string;
+  image: string;
+  imageAlt: string;
+}
+
+export const ORGANIZATION_TYPES: OrganizationType[] = [
+  {
+    id: 'dogum-gunu',
+    title: 'Doğum Günü Kutlaması',
+    description:
+      'Sevdiklerinizle sıcak bir masa etrafında tatlı ve kahve eşliğinde samimi doğum günü buluşmaları için bize ulaşın.',
+    image: BRAND_IMAGES.eventBirthday,
+    imageAlt: 'Mum ışıklı çikolatalı fıstıklı pasta ile temsili doğum günü kutlama masası',
+  },
+  {
+    id: 'arkadas-bulusmasi',
+    title: 'Arkadaş Buluşması',
+    description:
+      'Tatlı krizlerine ortak olacağınız, sohbetin kahve ve çikolatayla uzadığı keyifli arkadaş buluşmaları için planlama yapın.',
+    image: BRAND_IMAGES.eventFriends,
+    imageAlt: 'Arkadaşların tatlı ve kahve paylaştığı temsili buluşma masası',
+  },
+  {
+    id: 'aile-organizasyonu',
+    title: 'Aile Organizasyonu',
+    description:
+      'Hafta sonu tatlı molaları ve kalabalık aile çay-kahve buluşmaları için uygun masa düzeni hakkında bilgi alın.',
+    image: BRAND_IMAGES.eventFamily,
+    imageAlt: 'Çay, Türk kahvesi ve tatlı çeşitleriyle hazırlanmış temsili aile masası',
+  },
+  {
+    id: 'grup-etkinligi',
+    title: 'Grup Etkinliği',
+    description:
+      'Kalabalık ekipler, öğrenci grupları veya topluluk buluşmaları için müsaitlik durumunu önceden sorabilirsiniz.',
+    image: BRAND_IMAGES.eventGroup,
+    imageAlt: 'Katlı tatlı sunumlarıyla hazırlanmış temsili uzun grup masası',
+  },
+  {
+    id: 'is-toplantisi',
+    title: 'İş Toplantısı',
+    description:
+      'Resmiyeti yumuşatan şık bir atmosferde kahve ve tatlı eşliğinde gerçekleştirilecek görüşmeler için talebinizi iletin.',
+    image: BRAND_IMAGES.eventBusiness,
+    imageAlt: 'Espresso, not defteri ve tatlı tabağı ile temsili toplantı masası köşesi',
+  },
+  {
+    id: 'diger-ozel-gunler',
+    title: 'Diğer Özel Günler',
+    description:
+      'Yıl dönümü, küçük kutlamalar veya aklınızdaki farklı bir tatlı organizasyonu için detayları paylaşın.',
+    image: BRAND_IMAGES.eventSpecial,
+    imageAlt: 'Çiçek ve mumlarla süslenmiş temsili özel gün tatlı sunumu',
   },
 ];

@@ -3,6 +3,7 @@ import { AboutSection } from './components/AboutSection';
 import { CoffeeJourneySection } from './components/CoffeeJourneySection';
 import { ContactSection } from './components/ContactSection';
 import { DessertModal } from './components/DessertModal';
+import { EventsSection } from './components/EventsSection';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { HeroSection } from './components/HeroSection';
@@ -29,6 +30,7 @@ export default function App() {
         <MenuSection onSelectDessert={setSelectedDessert} />
         <CoffeeJourneySection />
         <AboutSection />
+        <EventsSection />
         <ReviewsSection />
         <InstagramSection />
         <ContactSection />
