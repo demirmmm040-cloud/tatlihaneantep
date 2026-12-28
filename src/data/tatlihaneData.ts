@@ -5,6 +5,11 @@ export const BRAND_IMAGES = {
   dubaiCup: '/src/assets/images/dubai_cup_dessert_1798296104587.jpg',
   interior: '/src/assets/images/tatlihane_cafe_interior_1798296104446.jpg',
   artisanTable: '/src/assets/images/artisan_desserts_table_1798296105196.jpg',
+  coffeeBeans: '/src/assets/images/coffee_step_beans_1798453053265.jpg',
+  coffeeGrinding: '/src/assets/images/coffee_step_grinding_1798453053348.jpg',
+  coffeeExtraction: '/src/assets/images/coffee_step_extraction_v2.jpg',
+  coffeeMilk: '/src/assets/images/coffee_step_milk_1798453054834.jpg',
+  coffeeLatteArt: '/src/assets/images/coffee_step_latte_art_1798453054716.jpg',
 } as const;
 
 export const BRAND_CONTACT = {
@@ -301,5 +306,74 @@ export const INSTAGRAM_GALLERY: GalleryFrame[] = [
     image: BRAND_IMAGES.interior,
     title: 'Tatlı Molası Atmosferi',
     alt: 'Koyu yeşil ve krem tonlarında temsili butik tatlı kafe atmosferi',
+  },
+];
+
+export interface CoffeeJourneyStep {
+  id: string;
+  number: string;
+  shortLabel: string;
+  title: string;
+  description: string;
+  detailNote: string;
+  image: string;
+  imageAlt: string;
+}
+
+export const COFFEE_JOURNEY_STEPS: CoffeeJourneyStep[] = [
+  {
+    id: 'cekirdek-secimi',
+    number: '01',
+    shortLabel: 'Çekirdek Seçimi',
+    title: 'Kahve Çekirdeklerinin Seçimi',
+    description:
+      'Her fincanın karakteri daha kavrulmuş çekirdeğe dokunulduğu anda başlar. Aroması dengeli, tatlılarımızla uyum içinde eşleşecek nitelikli çekirdeklerle yolculuğumuzun ilk adımı atılır.',
+    detailNote: 'Aroma · Denge · Taze karakter',
+    image: BRAND_IMAGES.coffeeBeans,
+    imageAlt: 'Koyu ceviz ağacı ve yeşil keten üzerinde kavrulmuş kahve çekirdekleri için temsili yakın plan fotoğraf',
+  },
+  {
+    id: 'ogutme-sureci',
+    number: '02',
+    shortLabel: 'Öğütme Süreci',
+    title: 'Öğütme Süreci',
+    description:
+      'Çekirdeklerin kokusu ve gövdesi öğütüldüğü an ortaya çıkar. Taze öğütülen kahve, demlemeye hazır homojen dokusuyla portafiltreye özenle doldurulur.',
+    detailNote: 'Taze öğütüm · İdeal incelik · Yoğun koku',
+    image: BRAND_IMAGES.coffeeGrinding,
+    imageAlt: 'Değirmenden portafiltreye taze öğütülmüş kahve dökülüşü için temsili yakın plan fotoğraf',
+  },
+  {
+    id: 'kahvenin-hazirlanmasi',
+    number: '03',
+    shortLabel: 'Espresso Akışı',
+    title: 'Kahvenin Hazırlanması',
+    description:
+      'Sıcak suyun taze öğütülmüş kahveden dengeli şekilde geçişiyle yoğun espresso fincana süzülür. Altın kahverengi krema tabakası, iyi hazırlanmış bir shot’ın en davetkâr imzasıdır.',
+    detailNote: 'Yoğun krema · Dengeli ekstraksiyon · Sıcak akış',
+    image: BRAND_IMAGES.coffeeExtraction,
+    imageAlt: 'Espresso makinesinde altın kremalı kahve akışı için temsili yakın plan fotoğraf',
+  },
+  {
+    id: 'sutun-hazirlanmasi',
+    number: '04',
+    shortLabel: 'Süt Köpüğü',
+    title: 'Sütün Hazırlanması',
+    description:
+      'Sütlü kahvelerin sırrı ipeksi dokudadır. Süt buharla nazikçe ısıtılıp havalandırılarak fincana kadifemsi bir yumuşaklık kazandıracak ince mikro köpüğe dönüşür.',
+    detailNote: 'İpeksi mikro köpük · Nazik buhar · Kadifemsi kıvam',
+    image: BRAND_IMAGES.coffeeMilk,
+    imageAlt: 'Baristanın çelik süt sürahisinde buharla süt köpürtmesi için temsili yakın plan fotoğraf',
+  },
+  {
+    id: 'sunum-ve-son-dokunus',
+    number: '05',
+    shortLabel: 'Sunum & Latte Art',
+    title: 'Sunum ve Son Dokunuş',
+    description:
+      'Köpürtülmüş süt sıcak espresso ile sabırla buluşturulur, fincanın yüzeyinde zarif bir latte art deseni oluşur. Son dokunuşla hazırlanan fincanınız tatlı molanıza eşlik etmek üzere sunulur.',
+    detailNote: 'Zarif latte art · Özenli servis · Sıcak fincan',
+    image: BRAND_IMAGES.coffeeLatteArt,
+    imageAlt: 'Koyu yeşil mermer üzerinde fincana latte art dökülüşü için temsili yakın plan fotoğraf',
   },
 ];

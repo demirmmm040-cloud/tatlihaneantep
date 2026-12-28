@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { AboutSection } from './components/AboutSection';
+import { CoffeeJourneySection } from './components/CoffeeJourneySection';
 import { ContactSection } from './components/ContactSection';
 import { DessertModal } from './components/DessertModal';
 import { Footer } from './components/Footer';
@@ -9,6 +10,7 @@ import { InstagramSection } from './components/InstagramSection';
 import { MenuSection } from './components/MenuSection';
 import { PakizeSection } from './components/PakizeSection';
 import { ReviewsSection } from './components/ReviewsSection';
+import { VideoShowcaseSection } from './components/VideoShowcaseSection';
 import { DessertItem } from './data/tatlihaneData';
 
 export default function App() {
@@ -22,8 +24,10 @@ export default function App() {
 
       <main>
         <HeroSection />
+        <VideoShowcaseSection />
         <PakizeSection onSelectDessert={setSelectedDessert} />
         <MenuSection onSelectDessert={setSelectedDessert} />
+        <CoffeeJourneySection />
         <AboutSection />
         <ReviewsSection />
         <InstagramSection />
